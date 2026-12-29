@@ -1,3 +1,4 @@
+/* global document */
 import { Plugin, ButtonView } from 'ckeditor5';
 import ImageFullBig from '../assets/icons/fullscreen-big.svg';
 import ImageFullCancel from '../assets/icons/fullscreen-cancel.svg';

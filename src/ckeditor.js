@@ -152,20 +152,20 @@ ClassicEditor.defaultConfig = {
 	},
 	image: {
 		toolbar: [
-		  'imageStyle:full',
-		  'imageStyle:alignLeft',
-		  'imageStyle:alignCenter',
-		  'imageStyle:alignRight',
-		  '|',
-		  'imageTextAlternative',
-		  '|',
-		  'linkImage'
+			'imageStyle:full',
+			'imageStyle:alignLeft',
+			'imageStyle:alignCenter',
+			'imageStyle:alignRight',
+			'|',
+			'imageTextAlternative',
+			'|',
+			'linkImage'
 		],
 		styles: [
-		  'full',
-		  'alignLeft',
-		  'alignCenter',
-		  'alignRight'
+			'full',
+			'alignLeft',
+			'alignCenter',
+			'alignRight'
 		]
 	},
 	table: {
