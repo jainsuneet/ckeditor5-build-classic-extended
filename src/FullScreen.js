@@ -1,7 +1,6 @@
-import Plugin from '@ckeditor/ckeditor5-core/src/plugin';
+import { Plugin, ButtonView } from 'ckeditor5';
 import ImageFullBig from '../assets/icons/fullscreen-big.svg';
 import ImageFullCancel from '../assets/icons/fullscreen-cancel.svg';
-import ButtonView from '@ckeditor/ckeditor5-ui/src/button/buttonview';
 import '../assets/css/style.css';
 
 export default class FullScreen extends Plugin {
