@@ -34,6 +34,7 @@ import {
 	LinkImage,
 	List,
 	MediaEmbed,
+	MediaEmbedStyle,
 	MediaEmbedToolbar,
 	PageBreak,
 	Paragraph,
@@ -96,6 +97,7 @@ ClassicEditor.builtinPlugins = [
 	Link,
 	List,
 	MediaEmbed,
+	MediaEmbedStyle,
 	MediaEmbedToolbar,
 	PageBreak,
 	Paragraph,
@@ -171,6 +173,13 @@ ClassicEditor.defaultConfig = {
 			'tableColumn',
 			'tableRow',
 			'mergeTableCells'
+		]
+	},
+	// Without this, the selected media widget shows an empty toolbar (widget-toolbar-no-items).
+	mediaEmbed: {
+		toolbar: [
+			'mediaEmbed:wrapText',
+			'mediaEmbed:breakText'
 		]
 	},
 	// This value must be kept in sync with the language defined in webpack.config.js.
